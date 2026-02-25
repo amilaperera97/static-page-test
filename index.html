@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mini Jira Clone (Demo)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f5f7;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+    }
+    .board {
+      display: flex;
+      gap: 16px;
+      margin-top: 30px;
+      justify-content: center;
+    }
+    .column {
+      background: #ffffff;
+      border-radius: 6px;
+      padding: 10px;
+      width: 250px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .column h3 {
+      text-align: center;
+    }
+    .card {
+      background: #eaecef;
+      margin: 8px 0;
+      padding: 8px;
+      border-radius: 4px;
+      cursor: grab;
+    }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #555;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Mini Jira Clone (Static Demo)</h1>
+
+<div class="board">
+  <div class="column">
+    <h3>To Do</h3>
+    <div class="card">Set up project</div>
+    <div class="card">Design UI</div>
+  </div>
+  <div class="column">
+    <h3>In Progress</h3>
+    <div class="card">Build board layout</div>
+  </div>
+  <div class="column">
+    <h3>Done</h3>
+    <div class="card">Create GitHub repo</div>
+  </div>
+</div>
+
+<footer>
+  Hosted as a static site — perfect for GitHub Pages
+</footer>
+
+</body>
+</html>
